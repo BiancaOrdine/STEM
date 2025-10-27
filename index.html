@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Elas Movem o Futuro</title>
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Skip link para navegadores por teclado -->
+  <a class="skip-link" href="#main-content">Ir para o conteúdo principal</a>
+
+  <header role="banner">
+    <div class="container-header">
+      <div class="title-box">
+        <h1>Elas Movem o Futuro!</h1>
+        <p class="subtitle">A ciência, a tecnologia e o futuro têm voz feminina.</p>
+      </div>
+
+      <nav class="main-nav" role="navigation" aria-label="Menu principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#o-que-e-stem">O que é STEM?</a></li>
+          <li><a href="#mulheres">Mulheres Brasileiras</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" role="main">
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <h2 id="hero-title">Mulheres transformando o STEM</h2>
+        <p>Conectando, inspirando e celebrando mulheres que fazem a diferença nas áreas de Ciência, Tecnologia, Engenharia, e Matemática. Descubra histórias, projetos e oportunidades para transformar o futuro. </p>
+
+        <div class="hero-actions">
+          <a class="btn" href="#projetos" role="button">Junte-se a nós</a>
+        </div>
+      </div>
+
+      <figure class="hero-image" aria-hidden="false">
+        <img src="assets/Elisa_Frota.png" alt="Retrato de Elisa Frota" width="400" height="400">
+        <!--<figcaption class="sr-only">Elisa Frota — pesquisadora brasileira (imagem ilustrativa)</figcaption>-->
+      </figure>
+    </section>
+
+    <!-- Tópicos --> 
+     <section id="cards-topicos" tabindex="9"> 
+  <div class="cards-topicos-pink">
+    <h2>Descubra o STEM</h2> 
+    <a href="#o-que-e-stem">
+    <button class="btn" id="btn-yellow" aria-label="Aprenda o que é STEM">Explore Agora</button> 
+  </a>
+  </div>
+
+  <div class="cards-topicos-yellow">
+    <h2>Mulheres que Inspiram</h2> 
+    <a href="#mulheres">
+    <button class="btn" id="btn-purple" aria-label="Conheça as mulheres inspirações de cada área STEM">Conheça Elas</button>
+  </a>
+  </div>
+
+  <div class="cards-topicos-purple">
+    <h2>Conecte-se e Participe</h2> 
+    <a href="#projetos">
+      <button class="btn" id="btn-pink" aria-label="Conheça as comunidades e junte-se a elas">Participe Já</button>
+    </a> 
+  </div>
+</section>
+
+    <section id="banner2" class="hero" aria-labelledby="hero-title">
+      <figure class="hero-image" aria-hidden="false">
+        <img src="assets/jaqueline_godoy.png" alt="Retrato de jaqueline Godoy" width="400" height="400">
+        <!--<figcaption class="sr-only">Elisa Frota — pesquisadora brasileira (imagem ilustrativa)</figcaption>-->
+      </figure>
+
+      <div class="hero-inner">
+        <p><b>Elas movem o futuro!</b> é uma iniciativa que celebra e inspira mulheres nas áreas de Ciência, Tecnologia, Engenharia e Matemática. Quer testar seus conhecimentos e se divertir? Participe do nosso jogo interativo e descubra o quanto você sabe sobre essas incríveis histórias! </p>
+
+        <div class="hero-actions">
+          <a class="btn-banner2" href="#curiosidades" role="button">Aceitar o Desafio</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="o-que-e-stem" class="container" class="stem-cards" aria-labelledby="stem-title">
+      <h2 id="stem-h2title">O que é STEM?</h2>
+      <p class="stem-ptitle">A sigla STEAM representa as áreas do conhecimento que impulsionam a inovação: Science (Ciência), Technology (Tecnologia), Engineering (Engenharia) e Mathematics (Matemática). Apesar dos avanços, as mulheres ainda são minoria nessas áreas, representando menos de 30% dos pesquisadores no mundo. <br><br> Cada mulher que escolhe esse caminho não apenas aprende — ela resiste, inspira e transforma.</p>
+
+      <div class="stem-grid">
+    <!-- CIÊNCIA -->
+    <div class="stem-card amarelo" tabindex="0">
+      <div class="stem-card-inner">
+        <div class="stem-card-front">
+          <img src="assets/ciencia.png" alt="Ícone representando ciência, com tubos de ensaio coloridos" />
+        </div>
+        <div class="stem-card-back">
+          <h4>Ciência (Science)</h4>
+          <p>Explora o mundo por meio da curiosidade, da pesquisa e das descobertas que transformam vidas.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TECNOLOGIA -->
+    <div class="stem-card roxo" tabindex="0">
+      <div class="stem-card-inner">
+        <div class="stem-card-front">
+          <img src="assets/computador.png" alt="Ícone de tecnologia com um chip eletrônico e circuitos" />
+        </div>
+        <div class="stem-card-back">
+          <h4>Tecnologia (Technology)</h4>
+          <p>Cria soluções que conectam pessoas e tornam o futuro mais inteligente e acessível.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ENGENHARIA -->
+    <div class="stem-card amarelo" tabindex="0">
+      <div class="stem-card-inner">
+        <div class="stem-card-front">
+          <img src="assets/engrenagem.png" alt="Ícone de engrenagens representando engenharia" />
+        </div>
+        <div class="stem-card-back">
+          <h4>Engenharia (Engineering)</h4>
+          <p>Constrói, inova e resolve problemas, transformando ideias em realidade.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MATEMÁTICA -->
+    <div class="stem-card roxo" tabindex="0">
+      <div class="stem-card-inner">
+        <div class="stem-card-front">
+          <img src="assets/calculadora.png" alt="Ícone de matemática com números e símbolos algébricos" />
+        </div>
+        <div class="stem-card-back">
+          <h4>Matemática (Mathematics)</h4>
+          <p>Revela padrões, resolve desafios e é a base de toda lógica e inovação.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+    </section>
+
+    <section id="mulheres" class="container2" aria-labelledby="mulheres-title">
+      <h2 id="mulheres-title">Elas fazem o Brasil acontecer</h2>
+      <p class="mulheres-ptitle">Conheça algumas mulheres brasileiras que transformaram (e ainda transformam) o país com talento, coragem e inteligência.</p>
+
+    <hr>
+      
+      <!-- CIÊNCIA -->
+      <article class="area" aria-labelledby="science-title">
+        <h3 id="science-title">Ciência (Science)</h3>
+
+        <div class="cards-people">
+          <div class="people" aria-labelledby="mayana">
+            <p class="pscience">Geneticista brasileira e referência mundial em estudos sobre doenças genéticas. Professora da USP, fundou o Centro de Pesquisas do Genoma Humano. É defensora da ética na ciência e da pesquisa com células-tronco no Brasil.</p>
+            <div class="img-h4">
+            <img class="img-people" src="assets/Mayana-Zatz.png" alt="Mayana Zatz, geneticista brasileira" width="300" height="250">
+            <h4 id="h4science">Mayana Zatz</h4>
+            </div>
+          </div>
+
+          <div class="people" aria-labelledby="celina">
+            <div class="img-h4">
+            <img class="img-people" src="assets/Celina-Turchi.png" alt="Celina Turchi, epidemiologista" width="300" height="250">
+            <h4 id="h4science">Celina Turchi</h4>
+            </div>
+            <p class="pscience">Epidemiologista reconhecida pela revista Nature e Time como uma das pessoas mais influentes do mundo em 2017. Foi a primeira a identificar a relação entre o vírus Zika e a microcefalia. Suas descobertas salvaram milhares de vidas e inspiraram jovens cientistas.</p>
+        </div>
+      </article>
+
+      <hr>
+      
+      <!-- TECNOLOGIA -->
+      <article class="area" aria-labelledby="tech-title">
+        <h3 id="tech-title">TECNOLOGIA (Technology)</h3>
+        
+        <div class="cards-people">
+          <article class="people" aria-labelledby="silvana">
+            <p class="ptech">Diretora do Olabi e líder do projeto “PretaLab”, que incentiva mulheres negras nas áreas de tecnologia e inovação. Atua para que o Brasil tenha uma tecnologia mais humana, diversa e acessível.</p>
+            <div class="img-h4">
+            <img class="img-people" src="assets/Silvana-Bahia.png" alt="Silvana Bahia" width="300" height="250">
+            <h4 id="h4tech">Silvana Bahia</h4>
+            </div>
+          </article>
+
+          <article class="people" aria-labelledby="nina">
+            <div class="img-h4">
+            <img class="img-people" src="assets/Nina-da-Hora.png" alt="Nina da Hora" width="300" height="250">
+            <h4 id="h4tech">Nina da Hora</h4>
+            </div>
+            <p class="ptech">Cientista da computação, hacker ética e pesquisadora de ética em IA. Criadora do “Computação da Hora”, projeto que democratiza o acesso ao pensamento computacional no Brasil. É símbolo de representatividade e inovação social.</p>
+          </article>
+        </div>
+      </article>
+
+      <hr>
+
+      <!-- ENGENHARIA -->
+      <article class="area" aria-labelledby="eng-title">
+        <h3 id="eng-title">ENGENHARIA (Engineering)</h3>
+        <div class="cards-people">
+          <article class="people" aria-labelledby="enedina">
+            <p class="peng">Primeira mulher negra engenheira civil do Brasil, formada em 1945. Superou o racismo e o machismo para atuar em grandes obras do Paraná e se tornou símbolo da resistência feminina na engenharia.</p>
+            <div class="img-h4">
+            <img class="img-people" src="assets/Enedina-Alves.png" alt="Enedina Alves Marques" width="300" height="250">
+            <h4 id="h4eng">Enedina Alves Marques</h4>
+            </div>
+          </article>
+
+          <article class="people" aria-labelledby="marcelle">
+            <div class="img-h4">
+            <img class="img-people" src="assets/Marcelle-Soares-Santos.png" alt="Marcelle Soares-Santos" width="300" height="250">
+            <h4 id="h4eng">Marcelle Soares-Santos</h4>
+            </div>
+            <p class="peng">Primeira mulher negra engenheira civil do Brasil, formada em 1945. Superou o racismo e o machismo para atuar em grandes obras do Paraná e se tornou símbolo da resistência feminina na engenharia.</p>
+          </article>
+        </div>
+      </article>
+
+      <hr>
+
+      <!-- MATEMÁTICA -->
+      <article class="area" aria-labelledby="math-title">
+        <h3 id="math-title">MATEMÁTICA (Mathematics)</h3>
+        
+        <div class="cards-people">
+          <article class="people" aria-labelledby="sonia">
+            <p class="pmath">Primeira mulher negra doutora em física no Brasil e professora do ITA. Reconhecida por sua dedicação à educação e à representatividade, atua na formação de novos cientistas e na luta por inclusão racial e de gênero na ciência.</p>
+            <div class="img-h4">
+            <img class="img-people" src="assets/Sônia-Guimarães.png" alt="Sônia Guimarães" width="300" height="250">
+            <h4 id="h4math">Sônia Guimarães</h4>
+            </div>
+          </article>
+
+          <article class="people" aria-labelledby="carolina">
+            <div class="img-h4">
+            <img class="img-people" src="assets/Carolina-Araújo.png" alt="Carolina Araújo" width="300" height="250">
+            <h4 id="h4math">Carolina Araújo</h4>
+            </div>
+            <p class="pmath">Matemática brasileira do IMPA, referência em geometria algébrica e primeira brasileira a receber o Prêmio Ramanujan. Fundadora do movimento “Mulheres na Matemática”, inspira meninas a verem que a lógica também é um espaço de sensibilidade e criatividade.</p>
+          </article>
+        </div>
+      </article>
+
+    </section>
+
+    <section id="projetos" class="container" aria-labelledby="projetos-title">
+      <h2 id="projetos-title">Conecte-se, inspire-se e transforme o STEAM</h2>
+      <p id="projetos-subtitle">Conheça comunidades fundadas por mulheres que fortalecem Ciência, Tecnologia, Engenharia, Artes e Matemática no Brasil</p>
+
+      <div class="projects-grid" role="list">
+        <article class="project-yellow" role="listitem">
+          <img src="assets/Programaria.png" alt="Logo Programaria" width="300" height="200">
+          <h4>Programaria</h4>
+          <p class="pcomunidade">O Programaria ensina mulheres a programar e acreditar no seu potencial. Com cursos acessíveis e uma comunidade acolhedora, mostra que a tecnologia também fala com a voz feminina — e que aprender código é um ato de empoderamento.</p>
+          <a class="card-link-purple" href="https://www.programaria.org/" aria-label="Saiba mais sobre Programaria">Saiba Mais!</a>
+        </article>
+
+        <article class="project-purple" role="listitem">
+          <img src="assets/PretaLab.png" alt="Logo PretaLab" width="300" height="200">
+          <h4>PretaLab</h4>
+          <p class="pcomunidade">O PretaLab conecta mulheres negras e indígenas à tecnologia e à inovação. Mais do que ensinar ferramentas, o projeto cria espaços de autonomia, representatividade e transformação social, mostrando que a diversidade move o futuro digital.</p>
+          <a class="card-link-yellow" href="https://www.pretalab.com/" aria-label="Saiba mais sobre PretaLab">Saiba Mais!</a>
+        </article>
+
+        <article class="project-yellow" role="listitem">
+          <img src="assets/meninascientistas.png" alt="Logo Meninas Cientistas" width="300" height="200">
+          <h4>Meninas Cientistas</h4>
+          <p class="pcomunidade">O Meninas Cientistas leva a ciência para escolas públicas, com experimentos, palestras e mentorias. Cada atividade inspira novas gerações a acreditarem que a ciência é, sim, lugar de meninas curiosas, criativas e cheias de futuro.</p>
+          <a class="card-link-purple" href="https://meninas.sbc.org.br/projetos-parceiros/meninas-cientistas/" aria-label="Saiba mais sobre Meninas Cientistas">Saiba Mais!</a>
+        </article>
+
+        <article class="project-purple" role="listitem">
+          <img src="assets/GECET.png" alt="Logo GECET" width="300" height="200">
+          <h4>GECET</h4>
+          <p class="pcomunidade">O grupo apoia estudantes de ensino médio, graduação e pós-graduação, buscando fomentar o interesse por engenharia, ciências exatas e tecnologias. A iniciativa visa diminuir índices de evasão feminina nessas áreas, promovendo inclusão e apoio contínuo.</p>
+          <a class="card-link-yellow" href="https://www.viser.com.br/gecet" aria-label="Saiba mais sobre GECET">Saiba Mais!</a>
+        </article>
+
+        <article class="project-yellow" role="listitem">
+          <img src="assets/MeninasDigitais.png" alt="Logo Meninas Digitais" width="300" height="200">
+          <h4>Meninas Digitais</h4>
+          <p class="pcomunidade">Idealizado por Caroline Oliveira, este projeto cria grupos de estudo e mentorias para estudantes do ensino médio. O objetivo é mostrar que a matemática é divertida, criativa e acessível, e que meninas podem se destacar na área.</p>
+          <a class="card-link-purple" href="https://meninas.sbc.org.br/" aria-label="Saiba mais sobre Meninas Digitais">Saiba Mais!</a>
+        </article>
+
+        <article class="project-purple" role="listitem">
+          <img src="assets/STEMMINAS.png" alt="Logo STEM para as MINAS" width="300" height="200">
+          <h4>STEM para as MINAS</h4>
+          <p class="pcomunidade">É uma iniciativa digital que inspira e apoia mulheres cis e trans nas áreas do STEM, oferecendo oportunidades educacionais, mentorias e acesso a eventos para aumentar a representatividade feminina e fortalecer a inclusão no STEM.</p>
+          <a class="card-link-yellow" href="https://www.stemparaminas.com/" aria-label="Saiba mais sobre STEM para as MINAS">Saiba Mais!</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- <section id="curiosidades" class="container" aria-labelledby="quiz-title">
+      <h2 id="quiz-title">Desafie-se e aprenda com as STEMs!</h2>
+      <p>Um quiz interativo para testar o que você sabe sobre as áreas STEM e as mulheres que brilham nelas.</p>
+      Aqui o quiz será adicionado via JS (acessível) 
+      <div id="quiz-area" aria-live="polite"></div>
+    </section>   -->
+
+    <section id="sobre" class="container-sobre" aria-labelledby="sobre-title">
+      <h2 id="sobre-title1">Por trás do projeto</h2>
+      <p class="sobre-ptitle">Entre descobertas e curiosidade, encontrei minha paixão pela tecnologia e pela inclusão. O <b>Elas Movem o Futuro!</b> mostra que todas nós temos lugar na ciência e na inovação.</p>
+
+      <article class="people" aria-labelledby="bianca">
+            <div class="img-h4-sobre">
+            <img class="img-people" src="assets/BiancaOrdine.png" alt="Bianca Ordine, fundadora" width="300" height="250">
+            <h4 id="h4sobre">Bianca Melissa Ordine Novais</h4>
+            </div>
+            <div class="div-sobre">
+            <p class="psobre">Sou <b>Bia Ordine</b>, estudante do SESI e SENAI, onde comecei minha jornada na tecnologia. Descobri o universo STEM através do projeto Pesquisa para Elas e do STEM para as MINAS. Hoje, desenvolvo um app que torna o inglês mais acessível para todos e sonho em cursar Engenharia de Software para continuar criando tecnologia que inclui e transforma.
+            O <b>Elas Movem o Futuro!</b> começou como um trabalho da escola e se tornou um projeto que celebra a <b>força feminina</b> e mostra que o <b>futuro também tem rosto de mulher.</b></p>
+            </div>
+          </article>
+    </section>
+
+    <blockquote class="motto">“Aprender, inspirar e transformar: juntas, construímos o futuro que queremos ver.”</blockquote>
+  
+<!-- Painel de Acessibilidade V5 -->
+</main>
+
+  <footer>
+  <div class="footer-top">
+    <div class="footer-col">
+      <h4 class="title-footer">Elas movem o futuro!</h4>
+      <p class="sub-footer">A ciência, a tecnologia e o futuro têm voz feminina.</p>
+
+      <div class="footer-contact">
+        <h4 class="h4footer">Contato/Redes Sociais</h4>
+        <div class="contact-icons">
+          <a href="mailto:ordinebianca@gmail.com">
+            <img src="assets/gmail.png" alt="" >
+          </a>
+          <a href="https://www.linkedin.com/in/biancaordine/">
+          <img src="assets/linkedin.png" alt="">
+          </a>
+          <a href="https://github.com/biancaordine">
+          <img src="assets/github-sign.png" alt="">
+          </a>
+          <a href="https://instagram.com/biiaordine" target="_blank">
+            <img src="assets/instagram.png" alt="">
+        </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="h4footer">Créditos/Agradecimentos</h4>
+      <p class="pfooter">
+        Projetos e comunidades citados no site são reais, com iniciativas que inspiram e transformam a vida de meninas e mulheres no STEM.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4 class="h4footer">Sobre o projeto</h4>
+      <p class="pfooter">
+        Criado por Bianca Melissa Ordine Novais, o <b>Elas Movem o Futuro!</b> celebra a força feminina no STEM, mostrando que o futuro também tem rosto de mulher. Com o objetivo de inspirar meninas a acreditarem no seu potencial nas áreas de ciência, tecnologia, engenharia e matemática.
+      </p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Elas Movem o Futuro – Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+
+<div vw class="enabled">
+  <div vw-access-button>🖐️</div>
+  <div vw-plugin-wrapper></div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  });
+</script>
+
+
+  <!-- seu script principal (manter em arquivo separado) -->
+  <script src="script.js" defer></script>
+  <script src="acessibilidade.js"></script>
+  
+
+<button id="vlibras-outside" aria-label="Abrir VLibras" title="Abrir VLibras" style="position:fixed;right:22px;bottom:82px;z-index:10001;background:var(--ap-white);border:none;border-radius:50%;width:44px;height:44px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,0.12);"><svg class="ap-svg" viewBox="0 0 24 24" width="20" height="20" focusable="false" aria-hidden="true"><path fill="currentColor" d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm1 14h-2v-2h2v2zm0-4h-2V6h2v6z"/></svg></button>
+
+</body>
+</html>
